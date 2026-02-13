@@ -1,0 +1,2 @@
+dist
+proxypin_mcp_server

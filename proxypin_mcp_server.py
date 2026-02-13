@@ -280,5 +280,8 @@ def extract_api_endpoints(domain_filter: str = None):
         args["domain_filter"] = domain_filter
     return call_proxypin_tool("extract_api_endpoints", args)
 
-if __name__ == "__main__":
+def main():
     mcp.run()
+
+if __name__ == "__main__":
+    main()

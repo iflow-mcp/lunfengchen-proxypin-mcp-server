@@ -1,0 +1,2 @@
+[console_scripts]
+proxypin-mcp = proxypin_mcp_server:main
